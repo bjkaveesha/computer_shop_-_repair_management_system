@@ -1,0 +1,48 @@
+{
+  "name": "computer-shop-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Computer Shop Management System",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "migrate:codes": "ts-node src/scripts/addCodeColumns.ts"
+  },
+  "keywords": [
+    "computer-shop",
+    "api",
+    "typescript",
+    "express"
+  ],
+  "author": "Computer Shop Management",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@types/nodemailer": "^7.0.4",
+    "@types/sequelize": "^4.28.20",
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "express-validator": "^7.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.0.2",
+    "mysql2": "^3.15.3",
+    "nanoid": "^5.1.6",
+    "nodemailer": "^7.0.10",
+    "sequelize": "^6.37.7"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/multer": "^2.0.0",
+    "@types/node": "^24.3.1",
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}

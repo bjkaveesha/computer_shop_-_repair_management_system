@@ -1,0 +1,16 @@
+import { Request, Response, NextFunction } from 'express';
+import { User } from '../types';
+declare global {
+    namespace Express {
+        interface Request {
+            user?: User;
+        }
+    }
+}
+export declare const authenticateToken: (req: Request, res: Response, next: NextFunction) => Response<any, Record<string, any>> | undefined;
+export declare const authorizeRoles: (...roles: string[]) => (req: Request, res: Response, next: NextFunction) => Response<any, Record<string, any>> | undefined;
+export declare const requireAdmin: (req: Request, res: Response, next: NextFunction) => Response<any, Record<string, any>> | undefined;
+export declare const requireTechnician: (req: Request, res: Response, next: NextFunction) => Response<any, Record<string, any>> | undefined;
+export declare const requireCustomer: (req: Request, res: Response, next: NextFunction) => Response<any, Record<string, any>> | undefined;
+export declare const requireAdminOrTechnician: (req: Request, res: Response, next: NextFunction) => Response<any, Record<string, any>> | undefined;
+//# sourceMappingURL=auth.d.ts.map

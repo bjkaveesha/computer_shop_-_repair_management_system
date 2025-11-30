@@ -1,0 +1,36 @@
+{
+  "name": "computer-shop-management",
+  "version": "1.0.0",
+  "description": "Computer Shop and Repair Management System",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:customer\" \"npm run dev:admin\" \"npm run dev:technician\" \"npm run dev:backend\"",
+    "dev:customer": "cd customer && npm run dev",
+    "dev:admin": "cd admin && npm run dev",
+    "dev:technician": "cd technician && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "install:all": "npm install && cd customer && npm install && cd ../admin && npm install && cd ../technician && npm install && cd ../backend && npm install",
+    "build": "cd customer && npm run build && cd ../admin && npm run build && cd ../technician && npm run build && cd ../backend && npm run build"
+  },
+  "keywords": [
+    "computer-shop",
+    "repair-management",
+    "react",
+    "typescript",
+    "mysql"
+  ],
+  "author": "Computer Shop Management",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
+
+
+
+
+
+
+
+
